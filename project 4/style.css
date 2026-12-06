@@ -1,0 +1,139 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf2fa;
+    color: #26354a;
+    margin: 0;
+}
+
+/* Website header */
+header {
+    background-color: #5275b5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+/* Main content */
+main {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px #d5ddeb;
+}
+
+h2 {
+    color: #42639c;
+    margin-top: 0;
+}
+
+/* Assignment form */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8c7df;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+    background-color: #5275b5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #38588f;
+}
+
+/* Assignment list */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f1f5fc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #5275b5;
+    overflow-wrap: anywhere;
+}
+
+li input {
+    width: auto;
+    margin-right: 10px;
+}
+
+li p {
+    margin: 8px 0;
+}
+
+/* Priority colors */
+.high {
+    color: #bd3939;
+    font-weight: bold;
+}
+
+.medium {
+    color: #a36b13;
+    font-weight: bold;
+}
+
+.low {
+    color: #36834b;
+    font-weight: bold;
+}
+
+/* Completed assignments */
+.completed .assignment-title {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-button {
+    background-color: #c65b5b;
+    margin-top: 8px;
+}
+
+.delete-button:hover {
+    background-color: #a83e3e;
+}
+
+footer {
+    text-align: center;
+    color: #65758b;
+    padding: 20px;
+    font-size: 14px;
+}
