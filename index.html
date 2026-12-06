@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Student Assignment Tracker</h1>
+        <p>Stay organized and keep track of your deadlines!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add Assignment</h2>
+
+            <form id="assignmentForm">
+                <label for="assignmentName">Assignment Name</label>
+                <input type="text" id="assignmentName"
+                    placeholder="Enter assignment" required>
+
+                <label for="className">Select Class</label>
+                <select id="className">
+                    <option>CS 111</option>
+                    <option>LAW 201</option>
+                    <option>CRES 101</option>
+                    <option>Political Science</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate" required>
+
+                <label for="priority">Priority Level</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="submit">Add Assignment</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Assignments</h2>
+            <p id="assignmentCount">0 of 0 completed</p>
+            <ul id="assignmentList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Nora Church | CS 111 Project 4</p>
+    </footer>
+
+</body>
+</html>
